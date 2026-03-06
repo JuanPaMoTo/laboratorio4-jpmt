@@ -5,7 +5,7 @@ function encriptar()
     let textoE = "";
 
     textoE = document.getElementById("textoE").value;
-    document.getElementById("rta").innerHTML = "Respuesta: " + textoE;
+    document.getElementById("rta").innerHTML = "El texto a cifrar: " + textoE;
 
     e = Number(document.getElementById("valore").value);
     document.getElementById("rta").innerHTML += "<br>Valor e: " + e;
